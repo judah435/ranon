@@ -1,0 +1,90 @@
+body{
+    height: 190vh;
+    background-color: gray;
+}
+header{
+    font-size: 300px;
+    text-align: center;
+    height:400PX ;
+}
+h1{
+    font-size: 150px;
+    text-align: center;
+    height: 105px;
+}
+img{
+    border-radius: 900px;
+}
+
+
+
+
+.first-box{
+    justify-content: space-evenly;
+   display: flex;
+   flex-direction: column;
+    align-items: center;
+   height: 1000px;
+
+}
+.ss{
+     background-color: black;
+    color:white;
+    border-radius: 400px;
+    height: 88px;
+    width: 780px;
+    font-size: 25px;
+    text-align: center;
+    
+}
+.dd{
+    font-size: 50px;
+}
+
+.second-box{
+      justify-content: center;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   font-size: 25px;
+}
+h2{
+    font-size: 50px;
+}
+
+
+
+
+
+
+.car-v1{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+img{
+     text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+.contacts{
+      display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+ @media (min-width:1050px) and (max-width:9000px){
+    .body{
+        background-color: gray;
+    }
+ }
+          
